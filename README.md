@@ -17,7 +17,7 @@ Most of what exists is moderation: commands to boot and ban, a block on blank ch
 | **Contents** | 3 source files · 1 icon sheet |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/roleplay-online
+https://atomixentertainment.org/roleplay-online
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
